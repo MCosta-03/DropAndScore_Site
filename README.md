@@ -1,1 +1,3 @@
-# mcosta-03.github.io
+# Drop & Score
+
+Um jogo de entertenimento para passar o tempo.
