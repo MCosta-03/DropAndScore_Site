@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drop & Score - Jogo de Física e Raciocínio</title>
+    <meta name="description"
+        content="Drop & Score: Um jogo para telemóvel simples e desafiante. Traça caminhos com tábuas de madeira e acerta com a bola de ténis no balde. Descarrega já!">
+
+    <!-- Google Fonts: Outfit (headings) and Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <span class="logo-ball"><i class="fa-solid fa-baseball"></i></span>
+                <span class="logo-text">Drop &amp; Score</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">Início</a>
+                <a href="#story" class="nav-link">História</a>
+                <a href="#how-to-play" class="nav-link">Como Jogar</a>
+                <a href="#more" class="nav-link">Mais</a>
+                <a href="#play-now" class="nav-btn">Descarregar</a>
+            </nav>
+            <button class="mobile-toggle" aria-label="Menu" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay">
+        <div class="mobile-menu-card">
+            <button class="close-btn" id="closeMenuBtn"><i class="fa-solid fa-xmark"></i></button>
+            <nav class="mobile-nav">
+                <a href="#hero" class="mobile-link">Início</a>
+                <a href="#story" class="mobile-link">História</a>
+                <a href="#how-to-play" class="mobile-link">Como Jogar</a>
+                <a href="#more" class="mobile-link">Mais</a>
+                <a href=" #play-now" class="mobile-btn">Descarregar Agora</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge"><i class="fa-brands"></i> Disponível para Android e Windows</span>
+                <h1 class="hero-title">Traça o caminho.<br>Acerta no <span class="highlight">Balde</span>.</h1>
+                <p class="hero-subtitle">
+                    Um jogo de física minimalista, infinito e altamente viciante. O objetivo é simples: levar a bola de
+                    ténis até ao balde de madeira. O desafio? Deves criar o caminho perfeito usando as tábuas e objetos
+                    que o próprio jogo te fornece dinamicamente.
+                </p>
+                <div class="hero-actions">
+                    <a href="#" class="download-temp-btn" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Descarregar</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Side Phone Showcase -->
+            <div class="hero-showcase">
+                <div class="phone-mockup-wrapper">
+                    <div class="phone-mockup landscape">
+                        <div class="phone-speaker"></div>
+                        <div class="phone-screen">
+                            <img src="img/ingame.png" alt="Ecrã do Jogo Drop & Score" class="phone-screenshot">
+                        </div>
+                        <div class="phone-home-indicator"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- História Section -->
+    <section id="story" class="story-section">
+        <div class="container story-grid">
+            <div class="story-img">
+                <img src="img/openclipart-vectors-tennis-2025095_1920.png">
+            </div>
+            <div class="story-content">
+                <span class="section-tag">A Ideia</span>
+                <h2 class="section-title">Como Nasceu a Ideia?</h2>
+                <p>
+                    O <strong>Drop & Score</strong> é um jogo de física 2D minimalista, criado para entreteinimento
+                    e desafio, com o objetivo de proporcionar momentos de diversão e descontração.
+                </p>
+                <p>
+                    A ideia era criar um jogo simples e que desse sempre para jogar, não tendo níveis, mas sim que
+                    tivesse uma dificuldade crescente de acordo com a pontuação do jogador.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Play Section -->
+    <section id="how-to-play" class="how-to-play-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Jogabilidade</span>
+                <h2 class="section-title">Como Jogar?</h2>
+                <p class="section-subtitle">Não precisas de controlos complexos. Apenas da tua criatividade e das leis
+                    da física.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon"><i class="fa-solid fa-hand-pointer"></i></div>
+                    <h3>Posiciona os Objetos</h3>
+                    <p>Arrasta e posiciona as tábuas de madeira no ecrã. Roda as tábuas para definir o ângulo de
+                        ressalto perfeito.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon"><i class="fa-solid fa-play"></i></div>
+                    <h3>Lança a Bola</h3>
+                    <p>Prime o botão de largar a bola. A gravidade entra em ação e a bola de ténis começará a descer
+                        pelo percurso que planeaste.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon"><i class="fa-solid fa-bucket"></i></div>
+                    <h3>Acerta no Balde</h3>
+                    <p>Faz com que a bola ressalte nos objetos e caia diretamente no balde de madeira para ganhares
+                        pontos e continuares a tua corrida infinita. Simples, certo?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="play-now" class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-badge"><i class="fa-solid fa-star"></i> Comece sua experiência!</div>
+                <h2>Pronto para testar a tua pontaria?</h2>
+                <p>Descarrega o Drop & Score agora gratuitamente, e comece a desenhar caminhos
+                    vitoriosos!</p>
+
+                <a href="#" class="download-temp-btn">
+                    <i class="fa-solid fa-download"></i>
+                    <span>Descarregar</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="more" class="how-to-play-section">
+        <div class="container">
+
+            <div class="hero-content">
+                <div class="section-more">
+                    <span class="section-tag">Meu Repositório</span>
+                    <h2 class="section-title">GITHUB</h2>
+                    <p class="hero-subtitle">
+                        O GitHub é uma plataforma utilizada por programadores para armazenar, gerir e colaborar em
+                        projetos
+                        de software. Permite acompanhar alterações ao código, trabalhar em equipa e partilhar projetos
+                        com
+                        a comunidade.
+                    </p>
+                    <p class="hero-subtitle">
+                        Explore o meu GitHub para conhecer os projetos que desenvolvi, as tecnologias com que trabalho e
+                        a
+                        minha evolução na área do desenvolvimento de software.
+                    </p>
+                    <a href="https://github.com/MCosta-03" class="visit-github-btn" target="_blank">
+                        <i class="fa-solid fa-external-link"></i>
+                        <span>Visitar</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-ball"><i class="fa-solid fa-baseball"></i></span>
+                    <span class="logo-text">Drop &amp; Score</span>
+                </a>
+                <p>O quebra-cabeças físico de bolso definitivo.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacidade</a>
+                <a href="#">Termos de Uso</a>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 Drop & Score. Todos os direitos reservados. Desenvolvido em Unity.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Game & UI Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
