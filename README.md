@@ -1,3 +1,3 @@
 # Drop & Score
 
-Um jogo de entertenimento para passar o tempo.
+Um jogo de entretenimento para passar o tempo.
